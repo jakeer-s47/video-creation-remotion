@@ -44,7 +44,7 @@ export const Scene01_Opener: React.FC = () => {
             fontFamily: FONT_FAMILY,
             fontSize: 38,
             fontWeight: 600,
-            color: COLORS.dinobotRed,
+            color: COLORS.primary,
             letterSpacing: 10,
             textTransform: "uppercase",
             opacity: line1Progress,
@@ -52,13 +52,13 @@ export const Scene01_Opener: React.FC = () => {
             marginBottom: 12,
           }}
         >
-          India&apos;s Biggest AI Summit 2026
+          India&apos;s #1 AI Voice Platform
         </div>
 
         <div
           style={{
             fontFamily: FONT_FAMILY,
-            fontSize: 110,
+            fontSize: 130,
             fontWeight: 900,
             color: COLORS.textDark,
             opacity: line2Progress,
@@ -66,7 +66,7 @@ export const Scene01_Opener: React.FC = () => {
             letterSpacing: -2,
           }}
         >
-          Bharat Mandapam
+          Zingaro.ai
         </div>
 
         <div
@@ -80,14 +80,14 @@ export const Scene01_Opener: React.FC = () => {
             marginTop: 10,
           }}
         >
-          New Delhi, India
+          Build Voice Agents in Minutes
         </div>
 
         <div
           style={{
             width: lineWidth,
             height: 4,
-            background: COLORS.dinobotRed,
+            background: COLORS.primary,
             borderRadius: 2,
             marginTop: 36,
             marginBottom: 36,
@@ -99,13 +99,13 @@ export const Scene01_Opener: React.FC = () => {
             fontFamily: FONT_FAMILY,
             fontSize: 40,
             fontWeight: 700,
-            color: COLORS.dinobotRed,
+            color: COLORS.primary,
             letterSpacing: 14,
             textTransform: "uppercase",
             opacity: presentsOpacity,
           }}
         >
-          Presents
+          Conversational AI
         </div>
       </AbsoluteFill>
     </AbsoluteFill>

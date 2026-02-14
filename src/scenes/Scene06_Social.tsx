@@ -1,7 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig, spring, interpolate } from "remotion";
 import { Background } from "../components/Background";
-import { StatsCounter } from "../components/StatsCounter";
 import { COLORS } from "../lib/colors";
 import { FONT_FAMILY } from "../lib/typography";
 
@@ -15,7 +14,18 @@ export const Scene06_Social: React.FC = () => {
   const rightProgress = spring({ frame: frame - 15, fps, config: { damping: 10, mass: 1.2 } });
   const rightScale = interpolate(rightProgress, [0, 1], [0.5, 1]);
 
-  const features = ["24/7 Uptime", "Auto Updates", "Private Instances"];
+  const features = ["<300ms Latency", "99.9% Uptime", "24/7 Support"];
+
+  // Star rating animation
+  const ratingProgress = spring({ frame: frame - 5, fps, config: { damping: 12, mass: 1 } });
+
+  // Counter animation for review count
+  const reviewCount = Math.round(
+    interpolate(frame, [5, 55], [0, 523], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    })
+  );
 
   return (
     <AbsoluteFill>
@@ -29,7 +39,7 @@ export const Scene06_Social: React.FC = () => {
           gap: 0,
         }}
       >
-        {/* Left: Waitlist counter */}
+        {/* Left: Rating & Reviews */}
         <div
           style={{
             flex: 1,
@@ -42,14 +52,39 @@ export const Scene06_Social: React.FC = () => {
             transform: `translateY(${leftY}px)`,
           }}
         >
-          <StatsCounter
-            target={2100}
-            suffix="+"
-            color={COLORS.successGreen}
-            fontSize={150}
-            startFrame={5}
-            duration={50}
-          />
+          {/* Star rating */}
+          <div
+            style={{
+              fontFamily: FONT_FAMILY,
+              fontSize: 150,
+              fontWeight: 900,
+              color: COLORS.primary,
+              opacity: ratingProgress,
+              fontVariantNumeric: "tabular-nums",
+            }}
+          >
+            4.8/5
+          </div>
+          <div
+            style={{
+              display: "flex",
+              gap: 8,
+              marginBottom: 8,
+            }}
+          >
+            {[1, 2, 3, 4, 5].map((star) => (
+              <span
+                key={star}
+                style={{
+                  fontSize: 40,
+                  opacity: ratingProgress,
+                  filter: star === 5 ? "grayscale(50%)" : "none",
+                }}
+              >
+                {"\u2B50"}
+              </span>
+            ))}
+          </div>
           <div
             style={{
               fontFamily: FONT_FAMILY,
@@ -58,7 +93,7 @@ export const Scene06_Social: React.FC = () => {
               color: COLORS.textGray,
             }}
           >
-            On the Waitlist
+            {reviewCount.toLocaleString()} Reviews
           </div>
         </div>
 
@@ -67,7 +102,7 @@ export const Scene06_Social: React.FC = () => {
           style={{
             width: 2,
             height: 200,
-            background: `linear-gradient(180deg, transparent, ${COLORS.dinobotRed}, transparent)`,
+            background: `linear-gradient(180deg, transparent, ${COLORS.primary}, transparent)`,
             opacity: interpolate(frame, [10, 30], [0, 1], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
@@ -101,13 +136,24 @@ export const Scene06_Social: React.FC = () => {
           <div
             style={{
               fontFamily: FONT_FAMILY,
-              fontSize: 140,
+              fontSize: 130,
               fontWeight: 900,
-              color: COLORS.dinobotRed,
+              color: COLORS.primary,
               letterSpacing: -2,
             }}
           >
-            $9/mo
+            {"\u20B9"}500/mo
+          </div>
+          <div
+            style={{
+              fontFamily: FONT_FAMILY,
+              fontSize: 30,
+              fontWeight: 500,
+              color: COLORS.accent,
+              marginTop: 4,
+            }}
+          >
+            14-Day Free Trial
           </div>
 
           {/* Feature pills */}
@@ -128,8 +174,8 @@ export const Scene06_Social: React.FC = () => {
                     opacity: featOpacity,
                     padding: "10px 24px",
                     borderRadius: 20,
-                    background: COLORS.bgLightGreen,
-                    border: "1px solid rgba(76, 175, 80, 0.2)",
+                    background: COLORS.bgLightOrange,
+                    border: "1px solid rgba(249, 115, 22, 0.2)",
                   }}
                 >
                   {feat}

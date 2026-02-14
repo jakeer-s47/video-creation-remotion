@@ -4,14 +4,24 @@ import { COLORS } from "../lib/colors";
 import { FONT_FAMILY } from "../lib/typography";
 
 const FEATURE_ICONS: Record<string, string> = {
-  "Workflow Automation": "\u2699\uFE0F",
-  "Code & Dev Tools": "\uD83D\uDCBB",
-  "Browser Control": "\uD83C\uDF10",
-  "File Management": "\uD83D\uDCC1",
-  "Smart Home": "\uD83C\uDFE0",
-  "API Integration": "\uD83D\uDD17",
-  "Content Creation": "\u270D\uFE0F",
-  "Personal Assistant": "\uD83E\uDD16",
+  // Zingaro voice agent features
+  "Inbound Calls": "\uD83D\uDCDE",
+  "Outbound Campaigns": "\uD83D\uDCE2",
+  "30+ Languages": "\uD83C\uDF10",
+  "Emotion Detection": "\uD83E\uDDE0",
+  "CRM Integration": "\uD83D\uDCCA",
+  "WhatsApp & Web": "\uD83D\uDCAC",
+  "Real-time Analytics": "\uD83D\uDCC8",
+  "Human Handoff": "\uD83E\uDD1D",
+  // Additional agent capabilities
+  "Lead Qualification": "\uD83C\uDFAF",
+  "Appointment Booking": "\uD83D\uDCC5",
+  "Payment Collection": "\uD83D\uDCB3",
+  "Survey & Feedback": "\uD83D\uDCDD",
+  "Order Tracking": "\uD83D\uDCE6",
+  "FAQ & Support": "\u2753",
+  "Voice Cloning": "\uD83C\uDFA4",
+  "Call Recording": "\uD83D\uDD34",
 };
 
 export const FeatureCard: React.FC<{
@@ -35,16 +45,16 @@ export const FeatureCard: React.FC<{
       style={{
         opacity: progress,
         transform: `translateY(${(1 - progress) * 40}px) scale(${0.8 + progress * 0.2})`,
-        background: isEven ? COLORS.bgLightGreen : COLORS.bgLightRed,
+        background: isEven ? COLORS.bgLightOrange : COLORS.bgLightAmber,
         borderRadius: 16,
         padding: "28px 24px",
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
         justifyContent: "center",
-        gap: 12,
+        gap: 8,
         width: 340,
-        height: 210,
+        height: 180,
       }}
     >
       <span style={{ fontSize: 62 }}>{FEATURE_ICONS[label] || "\u2728"}</span>

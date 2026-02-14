@@ -6,9 +6,9 @@ import { COLORS } from "../lib/colors";
 import { FONT_FAMILY } from "../lib/typography";
 
 const PAIN_POINTS = [
-  "Docker configs...",
-  "CLI commands...",
-  "Server maintenance...",
+  "Expensive call centers...",
+  "Long setup times...",
+  "Language barriers...",
 ];
 
 export const Scene02_Problem: React.FC = () => {
@@ -63,7 +63,7 @@ export const Scene02_Problem: React.FC = () => {
                   left: -4,
                   height: 6,
                   width: `${strikeWidth}%`,
-                  background: COLORS.dinobotRed,
+                  background: COLORS.primary,
                   borderRadius: 3,
                 }}
               />
@@ -73,10 +73,10 @@ export const Scene02_Problem: React.FC = () => {
 
         <div style={{ marginTop: 40 }}>
           <BigText
-            text="ENOUGH."
+            text="NO MORE."
             fontSize={180}
             fontWeight={900}
-            color={COLORS.dinobotRed}
+            color={COLORS.primary}
             delay={70}
             animation="slam"
           />

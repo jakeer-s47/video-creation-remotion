@@ -41,7 +41,7 @@ export const Scene03_Intro: React.FC = () => {
         }}
       >
         <Img
-          src={staticFile("logo.png")}
+          src={staticFile("zingaro-logo.png")}
           style={{
             width: 250,
             height: 250,
@@ -57,13 +57,13 @@ export const Scene03_Intro: React.FC = () => {
             fontFamily: FONT_FAMILY,
             fontSize: 160,
             fontWeight: 900,
-            color: COLORS.dinobotRed,
+            color: COLORS.primary,
             opacity: nameProgress,
             transform: `translateY(${nameY}px)`,
             letterSpacing: -3,
           }}
         >
-          Dinobot.ai
+          Zingaro.ai
         </div>
 
         <div
@@ -77,24 +77,24 @@ export const Scene03_Intro: React.FC = () => {
             marginTop: 16,
           }}
         >
-          Your OpenClaw Ready for You
+          Your AI Voice Agent, Ready in 5 Minutes
         </div>
 
         <div
           style={{
             fontFamily: FONT_FAMILY,
             fontSize: 34,
-            fontWeight: 600,
-            color: COLORS.textGray,
+            fontWeight: 700,
+            color: COLORS.primary,
             opacity: subtitleOpacity,
             marginTop: 20,
-            padding: "12px 30px",
+            padding: "14px 36px",
             borderRadius: 40,
-            background: COLORS.bgLightGreen,
-            border: "1px solid rgba(76, 175, 80, 0.2)",
+            background: COLORS.bgLightOrange,
+            border: "2px solid rgba(249, 115, 22, 0.35)",
           }}
         >
-          Managed OpenClaw AI Hosting
+          Conversational AI Voice Agents Platform
         </div>
       </AbsoluteFill>
     </AbsoluteFill>

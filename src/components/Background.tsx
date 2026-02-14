@@ -13,27 +13,27 @@ export const Background: React.FC<{
     });
     return (
       <AbsoluteFill style={{ backgroundColor: COLORS.bgLight, overflow: "hidden" }}>
-        {/* Subtle red glow in corner */}
+        {/* Subtle orange glow in corner */}
         <div
           style={{
             position: "absolute",
             width: 800,
             height: 800,
             borderRadius: "50%",
-            background: `radial-gradient(circle, rgba(229, 57, 53, 0.06) 0%, transparent 70%)`,
+            background: `radial-gradient(circle, rgba(249, 115, 22, 0.06) 0%, transparent 70%)`,
             right: -200,
             top: -200,
             filter: "blur(60px)",
           }}
         />
-        {/* Subtle green glow */}
+        {/* Subtle amber glow */}
         <div
           style={{
             position: "absolute",
             width: 600,
             height: 600,
             borderRadius: "50%",
-            background: `radial-gradient(circle, rgba(76, 175, 80, 0.05) 0%, transparent 70%)`,
+            background: `radial-gradient(circle, rgba(245, 158, 11, 0.05) 0%, transparent 70%)`,
             left: `${glowX - 40}%`,
             bottom: -150,
             filter: "blur(50px)",
@@ -52,7 +52,7 @@ export const Background: React.FC<{
           width: 1200,
           height: 1200,
           borderRadius: "50%",
-          background: `radial-gradient(circle, ${COLORS.bgLightGreen} 0%, transparent 60%)`,
+          background: `radial-gradient(circle, ${COLORS.bgLightOrange} 0%, transparent 60%)`,
           right: -300,
           top: -300,
           filter: "blur(60px)",

@@ -1,29 +1,29 @@
 export const COLORS = {
-  // Primary brand
-  dinobotRed: "#E53935",
-  dinobotRedDark: "#C62828",
-  dinobotRedLight: "#FF5252",
+  // Primary brand — Zingaro Orange
+  primary: "#f97316",
+  primaryDark: "#ea580c",
+  primaryLight: "#fb923c",
 
-  // Success
-  successGreen: "#4CAF50",
-  successGreenDark: "#388E3C",
-  successGreenLight: "#81C784",
+  // Accent — Amber
+  accent: "#f59e0b",
+  accentDark: "#d97706",
+  accentLight: "#fbbf24",
 
   // Backgrounds
   bgDark: "#0D0D0D",
   bgDarkAlt: "#1A1A2E",
   bgLight: "#FFFFFF",
   bgLightGray: "#F5F5F5",
-  bgLightGreen: "#E8F5E9",
-  bgLightRed: "#FFEBEE",
+  bgLightOrange: "#fff7ed",
+  bgLightAmber: "#fffbeb",
 
   // Text
   textWhite: "#FFFFFF",
-  textDark: "#1A1A1A",
-  textGray: "#666666",
-  textLightGray: "#B0B0B0",
+  textDark: "#111827",
+  textGray: "#6b7280",
+  textLightGray: "#9ca3af",
 
   // Accents
-  accentGlow: "rgba(229, 57, 53, 0.3)",
-  accentGreenGlow: "rgba(76, 175, 80, 0.3)",
+  accentGlow: "rgba(249, 115, 22, 0.3)",
+  accentGreenGlow: "rgba(245, 158, 11, 0.3)",
 } as const;

@@ -6,14 +6,18 @@ import { COLORS } from "../lib/colors";
 import { FONT_FAMILY } from "../lib/typography";
 
 const FEATURES = [
-  "Workflow Automation",
-  "Code & Dev Tools",
-  "Browser Control",
-  "File Management",
-  "Smart Home",
-  "API Integration",
-  "Content Creation",
-  "Personal Assistant",
+  "Inbound Calls",
+  "Outbound Campaigns",
+  "30+ Languages",
+  "Lead Qualification",
+  "Appointment Booking",
+  "WhatsApp & Web",
+  "Real-time Analytics",
+  "Human Handoff",
+  "Payment Collection",
+  "CRM Integration",
+  "Voice Cloning",
+  "Call Recording",
 ];
 
 export const Scene05_Features: React.FC = () => {
@@ -38,7 +42,7 @@ export const Scene05_Features: React.FC = () => {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          gap: 40,
+          gap: 24,
         }}
       >
         {/* Title */}
@@ -53,7 +57,7 @@ export const Scene05_Features: React.FC = () => {
             letterSpacing: -1,
           }}
         >
-          What Your OpenClaw Can Do
+          What Your Voice Agent Can Do
         </div>
 
         {/* Feature grid */}
@@ -62,8 +66,8 @@ export const Scene05_Features: React.FC = () => {
             position: "relative",
             display: "grid",
             gridTemplateColumns: "repeat(4, 1fr)",
-            gap: 28,
-            padding: "0 40px",
+            gap: 20,
+            padding: "0 60px",
           }}
         >
           {FEATURES.map((feature, i) => (
@@ -78,7 +82,7 @@ export const Scene05_Features: React.FC = () => {
               left: sweepX,
               width: 200,
               height: "100%",
-              background: "linear-gradient(90deg, transparent, rgba(229,57,53,0.06), transparent)",
+              background: "linear-gradient(90deg, transparent, rgba(249,115,22,0.06), transparent)",
               pointerEvents: "none",
             }}
           />
