@@ -1,6 +1,9 @@
 import React from "react";
 import { Composition } from "remotion";
 import { DinobotVideo } from "./Video";
+import { ZingaroVideo } from "./ZingaroVideo";
+import { ZingaroWhatsAppDemo } from "./whatsapp-demo";
+import { TOTAL_DURATION } from "./whatsapp-demo/constants";
 import { loadSatoshiFonts } from "./lib/fonts";
 
 loadSatoshiFonts();
@@ -61,6 +64,24 @@ export const RemotionRoot: React.FC = () => {
           audioDir: "audio-aami",
           sceneDurations: AAMI_DURATIONS,
         }}
+      />
+      {/* Zingaro AI Brochure Video - 16 scenes */}
+      <Composition
+        id="ZingaroVideo"
+        component={ZingaroVideo}
+        durationInFrames={4374}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      {/* Zingaro WhatsApp Demo Video */}
+      <Composition
+        id="ZingaroWhatsAppDemo"
+        component={ZingaroWhatsAppDemo}
+        durationInFrames={TOTAL_DURATION}
+        fps={30}
+        width={1920}
+        height={1080}
       />
     </>
   );
